@@ -1,0 +1,23 @@
+# 第5课 · 相机内参（占位值，2026-10-12 补建；课上标定实测后替换并登记）
+# 依据 task5.pptx P3：标定文件当堂进组仓库，是第6课像素→方位角换算的基础
+# bearing = atan2(cx - u, fx)（左正右负）；u 为原图 640 像素列，cx=320
+image_width: 640
+image_height: 480
+camera_name: robot_cam
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [500.0, 0.0, 320.0, 0.0, 500.0, 240.0, 0.0, 0.0, 1.0]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.0, 0.0, 0.0, 0.0, 0.0]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [500.0, 0.0, 320.0, 0.0, 0.0, 500.0, 240.0, 0.0, 0.0, 0.0, 1.0, 0.0]

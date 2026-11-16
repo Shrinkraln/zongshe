@@ -1,0 +1,7 @@
+# ESP-IDF 构建产物（不入库，保证仓库干净）
+build/
+managed_components/
+
+# 运行时生成的配置（sdkconfig 由 menuconfig/构建自动生成）
+sdkconfig
+sdkconfig.old

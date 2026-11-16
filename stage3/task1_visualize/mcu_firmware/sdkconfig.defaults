@@ -1,0 +1,7 @@
+# 默认目标芯片：ESP32-S3（原生 USB → /dev/ttyACM0）
+# 若是经典 ESP32，改为 "esp32" 并删除已生成的 sdkconfig 后重新 build
+CONFIG_IDF_TARGET="esp32s3"
+
+# 官方例程默认值：主任务栈加大、关闭任务看门狗（micro-ROS 任务长驻）
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=3000
+CONFIG_ESP_TASK_WDT=n

@@ -1,0 +1,5 @@
+dependencies:
+  # micro-ROS 官方组件：版本号 22.x.y 对应 ROS 2 Humble（组件注册表语义化版本）
+  # 备选：把 micro_ros_espidf_component 仓库 humble 分支克隆到本项目 components/ 目录
+  micro-ros/micro_ros_espidf_component:
+    version: "^22.0.0"

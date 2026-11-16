@@ -59,3 +59,4 @@
 {"ts": "2026-10-19T16:57:45+08:00", "result": "拒绝", "evidence": ["[schema｜白名单/参数] 参数非法: Additional properties are not allowed ('speed' was unexpected)"], "replan_count": 0, "loop_count": 1}
 {"ts": "2026-10-19T16:57:45+08:00", "result": "超限", "evidence": ["规则①｜目标(50,50)超出地图范围"], "replan_count": 5, "loop_count": 5}
 {"ts": "2026-10-19T16:57:48+08:00", "result": "完成", "evidence": ["规则②｜语义地图中'cup'信息已过期（age_s=613366s > τ=1800s）。当前可用: W1_door, W2_charge, W3_podium, W4_shelf, W5_window, W6_bench, W7_trash, W8_home, bench, bottle, chair, charger, cup, door, home, podium, shelf, trash, window"], "replan_count": 1, "loop_count": 2}
+{"ts": "2026-11-09T15:59:03+08:00", "result": "完成", "evidence": [], "replan_count": 0, "loop_count": 1}

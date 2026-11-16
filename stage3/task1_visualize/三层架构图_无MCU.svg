@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="1240" height="760" fill="#FFFFFF"/>
+  <text x="620" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1F2A44">三层架构图 · 无MCU版</text>
+  <text x="620" y="60" text-anchor="middle" font-size="13" fill="#6B7A99">小组：____________　　日期：2026-08-31　　节点归属 + 话题流向</text>
+
+  <!-- ① 大脑 · 云端 -->
+  <rect x="40" y="84" width="1160" height="108" rx="10" fill="#F5F7FC" stroke="#AEB9D6" stroke-width="1.5"/>
+  <text x="56" y="108" font-size="15" font-weight="bold" fill="#3A4A76">① 大脑 · 云端</text>
+  <text x="1184" y="108" text-anchor="end" font-size="12" fill="#6B7A99">机器：云端服务器</text>
+  <rect x="400" y="120" width="440" height="52" rx="8" fill="#E9EDF8" stroke="#AEB9D6" stroke-dasharray="6 4"/>
+  <text x="620" y="143" text-anchor="middle" font-size="14" fill="#5A6A99">LLM / VLM 任务规划（本次课不启用）</text>
+  <text x="620" y="161" text-anchor="middle" font-size="11" fill="#8A97B8">指令、任务计划、证据链 —— 后续课接入</text>
+
+  <!-- 大脑 ↔ 小脑 -->
+  <line x1="540" y1="192" x2="540" y2="240" stroke="#AEB9D6" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="540,244 535,234 545,234" fill="#AEB9D6"/>
+  <text x="556" y="222" font-size="11" fill="#8A97B8">指令 / 证据（未启用）</text>
+
+  <!-- ② 小脑 · 树莓派 -->
+  <rect x="40" y="244" width="1160" height="200" rx="10" fill="#EFF8F5" stroke="#8FC0B4" stroke-width="1.5"/>
+  <text x="56" y="268" font-size="15" font-weight="bold" fill="#2F6B5C">② 小脑 · 上位机（树莓派）</text>
+  <text x="1184" y="268" text-anchor="end" font-size="12" fill="#5F8A7D">机器：树莓派 —— ssh 登录目标（robot-xxx）</text>
+
+  <!-- n1 rplidar 驱动节点 -->
+  <rect x="60" y="286" width="200" height="64" rx="8" fill="#FFFFFF" stroke="#4C8E7C" stroke-width="1.5"/>
+  <text x="160" y="312" text-anchor="middle" font-size="14" font-weight="bold" fill="#234A3F">rplidar 驱动节点</text>
+  <text x="160" y="332" text-anchor="middle" font-size="12" fill="#4C6B61">发布 /scan</text>
+
+  <!-- n2 teleop -->
+  <rect x="300" y="286" width="210" height="64" rx="8" fill="#FFFFFF" stroke="#4C8E7C" stroke-width="1.5"/>
+  <text x="405" y="312" text-anchor="middle" font-size="14" font-weight="bold" fill="#234A3F">teleop_twist_keyboard</text>
+  <text x="405" y="332" text-anchor="middle" font-size="12" fill="#4C6B61">发布 /cmd_vel（试遥控）</text>
+
+  <!-- n3 micro_ros_agent 不启动 -->
+  <rect x="550" y="286" width="230" height="64" rx="8" fill="#F4F4F4" stroke="#B0B0B0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="665" y="312" text-anchor="middle" font-size="14" fill="#909090">micro_ros_agent</text>
+  <text x="665" y="332" text-anchor="middle" font-size="12" fill="#A8A8A8">本次不启动（无 MCU）</text>
+
+  <!-- n4 自检/签核工具 -->
+  <rect x="60" y="370" width="450" height="52" rx="8" fill="#FFFFFF" stroke="#4C8E7C" stroke-width="1.5"/>
+  <text x="285" y="392" text-anchor="middle" font-size="13" font-weight="bold" fill="#234A3F">自检 / 签核工具</text>
+  <text x="285" y="411" text-anchor="middle" font-size="12" fill="#4C6B61">ros2 doctor · ros2 topic list · ros2 topic hz / echo</text>
+
+  <!-- RPLidar 雷达 -->
+  <rect x="1020" y="286" width="160" height="64" rx="8" fill="#FFF9EE" stroke="#D9A94A" stroke-width="1.5"/>
+  <text x="1100" y="312" text-anchor="middle" font-size="14" font-weight="bold" fill="#7A5A1E">RPLidar 雷达</text>
+  <text x="1100" y="332" text-anchor="middle" font-size="11" fill="#9A7C3A">机器：雷达本体</text>
+
+  <!-- Gazebo 仿真 -->
+  <rect x="1020" y="376" width="160" height="64" rx="8" fill="#EFF4FB" stroke="#7FA0CC" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="1100" y="402" text-anchor="middle" font-size="14" font-weight="bold" fill="#33537F">Gazebo 仿真</text>
+  <text x="1100" y="422" text-anchor="middle" font-size="11" fill="#5A7BA6">机器：任意 PC（替代来源）</text>
+
+  <!-- 雷达 → rplidar 节点（实测链路） -->
+  <path d="M 1020 352 L 1008 352 L 1008 460 L 160 460 L 160 356" fill="none" stroke="#D9A94A" stroke-width="2"/>
+  <polygon points="160,352 154,362 166,362" fill="#D9A94A"/>
+  <text x="585" y="478" text-anchor="middle" font-size="11" fill="#9A7C3A">USB 转串口 /dev/ttyUSB0（临时接入 · 实测链路）</text>
+
+  <!-- Gazebo → 上位机（仿真替代） -->
+  <line x1="1020" y1="408" x2="614" y2="408" stroke="#7FA0CC" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="608,408 618,402 618,414" fill="#7FA0CC"/>
+  <text x="820" y="400" text-anchor="middle" font-size="11" fill="#5A7BA6">ros_gz_bridge → /odom /imu /scan（仿真替代）</text>
+
+  <!-- rplidar 节点 → 订阅者 -->
+  <line x1="160" y1="286" x2="160" y2="200" stroke="#4C8E7C" stroke-width="2"/>
+  <polygon points="160,196 154,206 166,206" fill="#4C8E7C"/>
+  <text x="174" y="232" font-size="11" fill="#4C6B61">/scan → 订阅者（rviz / 签核）</text>
+
+  <!-- teleop → 电机（断开） -->
+  <line x1="405" y1="350" x2="405" y2="516" stroke="#E5484D" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="391" y1="421" x2="419" y2="449" stroke="#E5484D" stroke-width="3"/>
+  <line x1="419" y1="421" x2="391" y2="449" stroke="#E5484D" stroke-width="3"/>
+  <text x="393" y="452" text-anchor="end" font-size="11" fill="#E5484D">无MCU：/cmd_vel → 电机 断开</text>
+
+  <!-- 脑干 → agent（正常路径，断开） -->
+  <line x1="665" y1="520" x2="665" y2="354" stroke="#D9A0A0" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="651" y1="421" x2="679" y2="449" stroke="#E5484D" stroke-width="3"/>
+  <line x1="679" y1="421" x2="651" y2="449" stroke="#E5484D" stroke-width="3"/>
+  <text x="679" y="452" font-size="11" fill="#A83A3A">正常路径：串口上行 /odom /imu —— 断开</text>
+
+  <!-- ③ 脑干 · ESP32-S3 缺位 -->
+  <rect x="40" y="520" width="1160" height="120" rx="10" fill="#FDF4F4" stroke="#D98C8C" stroke-width="1.8" stroke-dasharray="8 5"/>
+  <text x="56" y="544" font-size="15" font-weight="bold" fill="#A83A3A">③ 脑干 · ESP32-S3（本次缺位 —— 无 MCU）</text>
+  <text x="1184" y="544" text-anchor="end" font-size="12" fill="#B06A6A">机器：ESP32-S3 微控制器（不在线）</text>
+  <rect x="400" y="558" width="440" height="58" rx="8" fill="#F7E9E9" stroke="#D9A0A0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="620" y="584" text-anchor="middle" font-size="14" fill="#8A4A4A">固件：编码器 → /odom · IMU → /imu · 电机驱动</text>
+  <text x="620" y="603" text-anchor="middle" font-size="12" fill="#A87A7A">正常时经 micro_ros_agent 串口上行 —— 无 MCU 时全部不可用</text>
+
+  <!-- 图例 -->
+  <rect x="40" y="676" width="1160" height="60" rx="8" fill="#FAFAFA" stroke="#DDDDDD"/>
+  <text x="60" y="710" font-size="12" font-weight="bold" fill="#6B7A99">图例</text>
+  <line x1="120" y1="706" x2="170" y2="706" stroke="#4C8E7C" stroke-width="2"/>
+  <text x="180" y="710" font-size="11" fill="#4C6B61">实测链路（USB 串口直连）</text>
+  <line x1="400" y1="706" x2="450" y2="706" stroke="#AEB9D6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="460" y="710" font-size="11" fill="#8A97B8">缺位 / 未启用</text>
+  <line x1="620" y1="706" x2="670" y2="706" stroke="#7FA0CC" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="680" y="710" font-size="11" fill="#5A7BA6">仿真替代（ros_gz_bridge）</text>
+  <line x1="846" y1="692" x2="874" y2="720" stroke="#E5484D" stroke-width="2"/>
+  <line x1="874" y1="692" x2="846" y2="720" stroke="#E5484D" stroke-width="2"/>
+  <text x="886" y="710" font-size="11" fill="#E5484D">无MCU 断开</text>
+  <text x="1184" y="710" text-anchor="end" font-size="11" fill="#6B7A99">虚线框 = 本次缺位</text>
+</svg>
