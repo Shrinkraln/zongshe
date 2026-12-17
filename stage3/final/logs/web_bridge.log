@@ -1,0 +1,75 @@
+2026-11-16 17:16:04,095 INFO 看板桥起：http://0.0.0.0:5000  chain=/home/imain/workspace/zongshe_sum/stage3/final/chain.jsonl 日志=/home/imain/workspace/zongshe_sum/stage3/final/logs/web_bridge.log
+2026-11-16 17:16:04,096 INFO 订阅：/amcl_pose|/odom /map /scan /image_raw /agent/plan_events（QoS：传感器 BEST_EFFORT，地图 TRANSIENT_LOCAL）
+2026-11-16 17:16:04,096 WARNING Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+2026-11-16 17:16:04,108 INFO /map 首条收到：200x200 @ 0.050 m/格
+2026-11-16 17:16:04,117 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://113.54.246.130:5000
+2026-11-16 17:16:04,117 INFO [33mPress CTRL+C to quit[0m
+2026-11-16 17:16:04,157 INFO 位姿源：/odom 首条收到（odom 回退）
+2026-11-16 17:16:04,158 INFO /scan 首条收到：24 束 · range_max=5.00 m
+2026-11-16 17:16:29,143 INFO 127.0.0.1 - - [16/Nov/2026 17:16:29] "GET /socket.io/?transport=polling&EIO=4&t=1794820589.1412525 HTTP/1.1" 200 -
+2026-11-16 17:16:29,147 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:16:29,191 INFO 收到指令（5 字）：去门口看看
+2026-11-16 17:16:30,994 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:16:33,997 ERROR 127.0.0.1 - - [16/Nov/2026 17:16:33] code 400, message Bad request syntax ('\x81\x82\x11Ý¨=%ì\x81\x81®\x9fQ_\x9f\x88\x82\x9béQ\x13\x98\x01')
+2026-11-16 17:16:33,998 INFO 127.0.0.1 - - [16/Nov/2026 17:16:33] "[35m[1mNone /socket.io/?transport=websocket&EIO=4&sid=X5PkZfHlQjCfOFpIAAAA&t=1794820589.144271 HTTP/0.9[0m" HTTPStatus.BAD_REQUEST -
+2026-11-16 17:16:54,917 INFO 127.0.0.1 - - [16/Nov/2026 17:16:54] "GET / HTTP/1.1" 200 -
+2026-11-16 17:16:54,925 INFO 127.0.0.1 - - [16/Nov/2026 17:16:54] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:16:54,943 INFO 127.0.0.1 - - [16/Nov/2026 17:16:54] "GET /socket.io/?EIO=4&transport=polling&t=Q7ZfIiT HTTP/1.1" 200 -
+2026-11-16 17:16:54,949 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:16:54,949 INFO 127.0.0.1 - - [16/Nov/2026 17:16:54] "POST /socket.io/?EIO=4&transport=polling&t=Q7ZfIiZ&sid=HpjN8LMy_D__dIyEAAAC HTTP/1.1" 200 -
+2026-11-16 17:16:54,951 INFO 127.0.0.1 - - [16/Nov/2026 17:16:54] "GET /socket.io/?EIO=4&transport=polling&t=Q7ZfIia&sid=HpjN8LMy_D__dIyEAAAC HTTP/1.1" 200 -
+2026-11-16 17:16:54,953 INFO 127.0.0.1 - - [16/Nov/2026 17:16:54] "GET /socket.io/?EIO=4&transport=polling&t=Q7ZfIie&sid=HpjN8LMy_D__dIyEAAAC HTTP/1.1" 200 -
+2026-11-16 17:20:50,021 INFO 127.0.0.1 - - [16/Nov/2026 17:20:50] "[36mGET / HTTP/1.1[0m" 304 -
+2026-11-16 17:20:50,025 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:20:50,032 INFO 127.0.0.1 - - [16/Nov/2026 17:20:50] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:20:50,037 INFO 127.0.0.1 - - [16/Nov/2026 17:20:50] "GET /socket.io/?EIO=4&transport=polling&t=Q7ZgC5p HTTP/1.1" 200 -
+2026-11-16 17:20:50,039 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:20:50,039 INFO 127.0.0.1 - - [16/Nov/2026 17:20:50] "POST /socket.io/?EIO=4&transport=polling&t=Q7ZgC5s&sid=LTd1CTi-8XZSBB0zAAAE HTTP/1.1" 200 -
+2026-11-16 17:20:50,042 INFO 127.0.0.1 - - [16/Nov/2026 17:20:50] "GET /socket.io/?EIO=4&transport=polling&t=Q7ZgC5s.0&sid=LTd1CTi-8XZSBB0zAAAE HTTP/1.1" 200 -
+2026-11-16 17:20:54,042 INFO 收到指令（26 字）：去坐标 (8.0, 8.0) 处拍照，汇报看到了什么
+2026-11-16 17:21:04,899 INFO 收到指令（26 字）：去坐标 (8.0, 8.0) 处拍照，汇报看到了什么
+2026-11-16 17:21:15,680 INFO 收到指令（22 字）：在场地里找到红色水杯，拍照并报出它的大概位置
+2026-11-16 17:21:18,746 INFO 收到指令（29 字）：依次去 A 点和 B 点，各拍一张照片，汇报每处看到了什么
+2026-11-16 17:21:20,770 INFO 收到指令（29 字）：依次去 A 点和 B 点，各拍一张照片，汇报每处看到了什么
+2026-11-16 17:21:23,202 INFO 收到指令（29 字）：依次去 A 点和 B 点，各拍一张照片，汇报每处看到了什么
+2026-11-16 17:23:54,628 INFO 127.0.0.1 - - [16/Nov/2026 17:23:54] "GET / HTTP/1.1" 200 -
+2026-11-16 17:23:54,633 INFO 127.0.0.1 - - [16/Nov/2026 17:23:54] "GET /healthz HTTP/1.1" 200 -
+2026-11-16 17:26:58,316 INFO 127.0.0.1 - - [16/Nov/2026 17:26:58] "GET / HTTP/1.1" 200 -
+2026-11-16 17:26:58,321 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:26:58,326 INFO 127.0.0.1 - - [16/Nov/2026 17:26:58] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:26:58,331 INFO 127.0.0.1 - - [16/Nov/2026 17:26:58] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zhc0P HTTP/1.1" 200 -
+2026-11-16 17:26:58,336 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:26:58,337 INFO 127.0.0.1 - - [16/Nov/2026 17:26:58] "POST /socket.io/?EIO=4&transport=polling&t=Q7Zhc0S&sid=tCU_J7JBIRLoI-gxAAAG HTTP/1.1" 200 -
+2026-11-16 17:26:58,337 INFO 127.0.0.1 - - [16/Nov/2026 17:26:58] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zhc0S.0&sid=tCU_J7JBIRLoI-gxAAAG HTTP/1.1" 200 -
+2026-11-16 17:27:06,092 INFO 127.0.0.1 - - [16/Nov/2026 17:27:06] "[36mGET / HTTP/1.1[0m" 304 -
+2026-11-16 17:27:06,095 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:27:06,100 INFO 127.0.0.1 - - [16/Nov/2026 17:27:06] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:27:06,104 INFO 127.0.0.1 - - [16/Nov/2026 17:27:06] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zhdvs HTTP/1.1" 200 -
+2026-11-16 17:27:06,106 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:27:06,108 INFO 127.0.0.1 - - [16/Nov/2026 17:27:06] "POST /socket.io/?EIO=4&transport=polling&t=Q7Zhdvv&sid=nxuSWhvJlLibf4CfAAAI HTTP/1.1" 200 -
+2026-11-16 17:27:06,110 INFO 127.0.0.1 - - [16/Nov/2026 17:27:06] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zhdvv.0&sid=nxuSWhvJlLibf4CfAAAI HTTP/1.1" 200 -
+2026-11-16 17:28:29,014 INFO 127.0.0.1 - - [16/Nov/2026 17:28:29] "[36mGET / HTTP/1.1[0m" 304 -
+2026-11-16 17:28:29,017 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:28:29,025 INFO 127.0.0.1 - - [16/Nov/2026 17:28:29] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:28:29,028 INFO 127.0.0.1 - - [16/Nov/2026 17:28:29] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zhy9Y HTTP/1.1" 200 -
+2026-11-16 17:28:29,030 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:28:29,031 INFO 127.0.0.1 - - [16/Nov/2026 17:28:29] "POST /socket.io/?EIO=4&transport=polling&t=Q7Zhy9b&sid=VejrIRLUmicOxK1OAAAK HTTP/1.1" 200 -
+2026-11-16 17:28:29,033 INFO 127.0.0.1 - - [16/Nov/2026 17:28:29] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zhy9b.0&sid=VejrIRLUmicOxK1OAAAK HTTP/1.1" 200 -
+2026-11-16 17:28:41,299 INFO 127.0.0.1 - - [16/Nov/2026 17:28:41] "[36mGET / HTTP/1.1[0m" 304 -
+2026-11-16 17:28:41,302 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:28:41,309 INFO 127.0.0.1 - - [16/Nov/2026 17:28:41] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:28:41,313 INFO 127.0.0.1 - - [16/Nov/2026 17:28:41] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zh_9W HTTP/1.1" 200 -
+2026-11-16 17:28:41,315 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:28:41,317 INFO 127.0.0.1 - - [16/Nov/2026 17:28:41] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zh_9Y.0&sid=tC-DWXD8ruA4a-6WAAAM HTTP/1.1" 200 -
+2026-11-16 17:28:41,317 INFO 127.0.0.1 - - [16/Nov/2026 17:28:41] "POST /socket.io/?EIO=4&transport=polling&t=Q7Zh_9Y&sid=tC-DWXD8ruA4a-6WAAAM HTTP/1.1" 200 -
+2026-11-16 17:28:50,363 INFO 127.0.0.1 - - [16/Nov/2026 17:28:50] "[36mGET / HTTP/1.1[0m" 304 -
+2026-11-16 17:28:50,366 INFO 浏览器断开：127.0.0.1
+2026-11-16 17:28:50,370 INFO 127.0.0.1 - - [16/Nov/2026 17:28:50] "[36mGET /socket.io.min.js HTTP/1.1[0m" 304 -
+2026-11-16 17:28:50,374 INFO 127.0.0.1 - - [16/Nov/2026 17:28:50] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zi1N4 HTTP/1.1" 200 -
+2026-11-16 17:28:50,378 INFO 浏览器连接：127.0.0.1
+2026-11-16 17:28:50,378 INFO 127.0.0.1 - - [16/Nov/2026 17:28:50] "POST /socket.io/?EIO=4&transport=polling&t=Q7Zi1N7&sid=Bg6x9VKUT_HmaC2oAAAO HTTP/1.1" 200 -
+2026-11-16 17:28:50,380 INFO 127.0.0.1 - - [16/Nov/2026 17:28:50] "GET /socket.io/?EIO=4&transport=polling&t=Q7Zi1N8&sid=Bg6x9VKUT_HmaC2oAAAO HTTP/1.1" 200 -
+2026-11-16 17:49:56,661 INFO 浏览器断开：127.0.0.1

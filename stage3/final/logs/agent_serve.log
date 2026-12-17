@@ -1,0 +1,21 @@
+2026-11-16 17:16:03,983 INFO 状态机驻场就绪 · 干跑 · 订阅 /agent/instruction /agent/estop · 日志=/home/imain/workspace/zongshe_sum/stage3/final/logs/agent_serve.log
+2026-11-16 17:16:29,192 INFO 收到指令（5 字）：去门口看看
+2026-11-16 17:16:30,839 INFO plan_event plan：{"type": "plan", "tool_calls": [{"name": "navigate_to", "arguments": {"x": 8.6, "y": 5.2, "label": "W1_door"}}], "loop": 1}
+2026-11-16 17:16:30,840 INFO plan_event audit：{"type": "audit", "call": {"name": "navigate_to", "arguments": {"x": 8.6, "y": 5.2, "label": "W1_door"}}, "ok": true, "reason": "ok"}
+2026-11-16 17:16:30,840 INFO plan_event exec：{"type": "exec", "call": {"name": "navigate_to", "arguments": {"x": 8.6, "y": 5.2, "label": "W1_door"}}, "ok": true}
+2026-11-16 17:16:30,840 INFO plan_event report：{"type": "report", "result": "完成", "loop_count": 1, "replan_count": 0}
+2026-11-16 17:16:30,840 INFO 任务出口：完成 · 重规划 0 · 规划轮数 1
+2026-11-16 17:20:54,043 INFO 收到指令（26 字）：去坐标 (8.0, 8.0) 处拍照，汇报看到了什么
+2026-11-16 17:21:04,900 INFO 收到指令（26 字）：去坐标 (8.0, 8.0) 处拍照，汇报看到了什么
+2026-11-16 17:21:04,900 INFO 忙碌：拒绝新指令
+2026-11-16 17:21:04,900 INFO plan_event report：{"type": "report", "result": "忙碌", "reason": "正在执行上一指令，请稍后"}
+2026-11-16 17:21:15,681 INFO 收到指令（22 字）：在场地里找到红色水杯，拍照并报出它的大概位置
+2026-11-16 17:21:18,746 INFO 收到指令（29 字）：依次去 A 点和 B 点，各拍一张照片，汇报每处看到了什么
+2026-11-16 17:21:18,747 INFO 忙碌：拒绝新指令
+2026-11-16 17:21:18,747 INFO plan_event report：{"type": "report", "result": "忙碌", "reason": "正在执行上一指令，请稍后"}
+2026-11-16 17:21:20,771 INFO 收到指令（29 字）：依次去 A 点和 B 点，各拍一张照片，汇报每处看到了什么
+2026-11-16 17:21:20,771 INFO 忙碌：拒绝新指令
+2026-11-16 17:21:20,771 INFO plan_event report：{"type": "report", "result": "忙碌", "reason": "正在执行上一指令，请稍后"}
+2026-11-16 17:21:23,203 INFO 收到指令（29 字）：依次去 A 点和 B 点，各拍一张照片，汇报每处看到了什么
+2026-11-16 17:21:23,203 INFO 忙碌：拒绝新指令
+2026-11-16 17:21:23,203 INFO plan_event report：{"type": "report", "result": "忙碌", "reason": "正在执行上一指令，请稍后"}
